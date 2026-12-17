@@ -12,7 +12,7 @@
   "dependencies": {
     "@types/node": "^12.7.3",
     "canvas": "^2.6.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.6",
     "jimp": "^0.6.4",
     "noctis-starmap": "^1.0.2",
     "typescript": "^3.6.2",
